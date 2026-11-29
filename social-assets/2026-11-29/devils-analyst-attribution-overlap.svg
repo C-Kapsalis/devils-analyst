@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Platform conversions can overlap</title>
+  <desc id="d">Attribution reports can credit the same purchase more than once.. DEVIL'S ANALYST · Attribution reference A3 · No synthetic conversion figures used.</desc>
+  <rect width="1200" height="675" fill="#F7F8FA"/>
+  <rect x="0" y="0" width="14" height="675" fill="#2456A6"/>
+  <text x="72" y="66" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#64748B">FIELD NOTES / 29 NOV 2026</text>
+  <text x="72" y="135" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#10213A">Platform conversions can overlap</text>
+  <text x="72" y="178" font-family="Arial, sans-serif" font-size="22" fill="#475569">Attribution reports can credit the same purchase more than once.</text>
+  <rect x="72" y="248" width="300" height="125" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="94" y="288" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">PLATFORM A</text><text x="94" y="323" font-family="Arial, sans-serif" font-size="18" fill="#475569">Reported conversions.</text><rect x="430" y="248" width="300" height="125" rx="18" fill="#EEF4FF" stroke="#9DB8E6" stroke-width="2"/><text x="452" y="288" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">PLATFORM B</text><text x="452" y="323" font-family="Arial, sans-serif" font-size="18" fill="#475569">Reported conversions.</text><path d="M372 310 C420 310 425 390 510 390" stroke="#2456A6" stroke-width="4" fill="none"/><path d="M580 373 L580 390" stroke="#2456A6" stroke-width="4"/><text x="580" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#B45309">Possible overlap</text><rect x="825" y="248" width="303" height="125" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="847" y="288" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">STORE / BACKEND</text><text x="847" y="323" font-family="Arial, sans-serif" font-size="18" fill="#475569">Reconciliation source.</text><path d="M730 310 H825" stroke="#2456A6" stroke-width="4" fill="none"/><text x="72" y="510" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2456A6">A3 check: reconcile against one de-duplicated count.</text>
+  
+  <line x1="72" y1="612" x2="1128" y2="612" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="72" y="648" font-family="Arial, sans-serif" font-size="17" fill="#64748B">DEVIL'S ANALYST · Attribution reference A3 · No synthetic conversion figures used.</text>
+</svg>
