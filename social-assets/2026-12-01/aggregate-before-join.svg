@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Aggregate before joining facts</title>
+<desc id="desc">Spend and order fact tables are aggregated separately to a shared date and channel grain, then joined to calculate CAC or ROAS. Joining raw rows can duplicate spend.</desc>
+<rect width="1200" height="675" fill="#F5F3ED"/>
+<rect x="64" y="58" width="1072" height="559" rx="28" fill="#FFFEFA" stroke="#D8D4C9" stroke-width="2"/>
+<text x="112" y="140" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#172B3A">Aggregate before joining facts</text>
+<text x="112" y="185" font-family="Arial, sans-serif" font-size="24" fill="#53616B">Keep each fact at its own grain until both sides are summarized.</text>
+<rect x="112" y="236" width="300" height="116" rx="16" fill="#EAF1F5" stroke="#B9C9D8" stroke-width="2"/>
+<text x="146" y="278" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#315B7A">SPEND FACT</text>
+<text x="146" y="322" font-family="Arial, sans-serif" font-size="23" fill="#172B3A">Date · Channel · Spend</text>
+<rect x="112" y="388" width="300" height="116" rx="16" fill="#F8F0E4" stroke="#D9BE93" stroke-width="2"/>
+<text x="146" y="430" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#94602D">ORDER FACT</text>
+<text x="146" y="474" font-family="Arial, sans-serif" font-size="23" fill="#172B3A">Date · Channel · Orders</text>
+<path d="M426 294 H476 M426 446 H476 M476 294 V446 M476 370 H520" stroke="#8A9B9D" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M506 356 L522 370 L506 384" fill="none" stroke="#8A9B9D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="532" y="312" width="260" height="118" rx="16" fill="#EEF2F2" stroke="#B9C9C8" stroke-width="2"/>
+<text x="662" y="354" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#24565B">SHARED GRAIN</text>
+<text x="662" y="397" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#172B3A">Date + Channel</text>
+<path d="M806 370 H850" stroke="#8A9B9D" stroke-width="4" stroke-linecap="round"/>
+<path d="M837 356 L852 370 L837 384" fill="none" stroke="#8A9B9D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="866" y="312" width="222" height="118" rx="16" fill="#EAF1E9" stroke="#B5C9B2" stroke-width="2"/>
+<text x="977" y="354" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#426B45">JOIN + DIVIDE</text>
+<text x="977" y="397" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172B3A">CAC · ROAS</text>
+<rect x="532" y="464" width="556" height="62" rx="12" fill="#F7E9E5"/>
+<text x="810" y="504" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#9A493B">Raw row-to-row joins can duplicate spend</text>
+<text x="112" y="580" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#315B7A">DEVIL'S ANALYST · METHOD DIAGRAM · NO CLIENT DATA</text>
+</rect>
+</svg>
