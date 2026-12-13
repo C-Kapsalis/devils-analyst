@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#101923"/>
+<text x="72" y="82" fill="#f3f5f7" font-family="Arial,sans-serif" font-size="24" letter-spacing="4">COOPERATION BENCH · 9 DEC 2026</text>
+<text x="72" y="160" fill="#ffffff" font-family="Arial,sans-serif" font-size="52" font-weight="700">Tools are easy. People are hard.</text>
+<text x="72" y="207" fill="#aebdca" font-family="Arial,sans-serif" font-size="25">Three obligations beyond a successful tool call</text>
+<g transform="translate(72 280)">
+<rect width="320" height="220" rx="18" fill="#1d3342" stroke="#55c6b0" stroke-width="2"/>
+<text x="28" y="60" fill="#55c6b0" font-family="Arial,sans-serif" font-size="28" font-weight="700">01 · ASK</text>
+<text x="28" y="112" fill="#ffffff" font-family="Arial,sans-serif" font-size="25">Find the colleague</text>
+<text x="28" y="151" fill="#d3dde5" font-family="Arial,sans-serif" font-size="21">who knows what</text>
+<text x="28" y="182" fill="#d3dde5" font-family="Arial,sans-serif" font-size="21">the records omit.</text>
+</g>
+<g transform="translate(440 280)">
+<rect width="320" height="220" rx="18" fill="#1d3342" stroke="#e9b96e" stroke-width="2"/>
+<text x="28" y="60" fill="#e9b96e" font-family="Arial,sans-serif" font-size="28" font-weight="700">02 · WAIT</text>
+<text x="28" y="112" fill="#ffffff" font-family="Arial,sans-serif" font-size="25">Let the decision</text>
+<text x="28" y="151" fill="#d3dde5" font-family="Arial,sans-serif" font-size="21">arrive before</text>
+<text x="28" y="182" fill="#d3dde5" font-family="Arial,sans-serif" font-size="21">taking action.</text>
+</g>
+<g transform="translate(808 280)">
+<rect width="320" height="220" rx="18" fill="#1d3342" stroke="#8eb7ee" stroke-width="2"/>
+<text x="28" y="60" fill="#8eb7ee" font-family="Arial,sans-serif" font-size="28" font-weight="700">03 · TELL</text>
+<text x="28" y="112" fill="#ffffff" font-family="Arial,sans-serif" font-size="25">Inform the people</text>
+<text x="28" y="151" fill="#d3dde5" font-family="Arial,sans-serif" font-size="21">affected by</text>
+<text x="28" y="182" fill="#d3dde5" font-family="Arial,sans-serif" font-size="21">the outcome.</text>
+</g>
+<text x="72" y="574" fill="#ffffff" font-family="Arial,sans-serif" font-size="30" font-weight="700">75 simulated tasks · 22 models · 38.7% best reliable completion</text>
+<text x="72" y="620" fill="#8fa2b2" font-family="Arial,sans-serif" font-size="18">Authors' benchmark result · arXiv:2612.15271 · Preprint</text>
+</svg>
