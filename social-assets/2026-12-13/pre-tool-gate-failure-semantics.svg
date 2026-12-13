@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#101923"/>
+<text x="72" y="82" fill="#f3f5f7" font-family="Arial,sans-serif" font-size="24" letter-spacing="4">PRE-TOOL MEDIATION · arXiv:2612.16477</text>
+<text x="72" y="160" fill="#ffffff" font-family="Arial,sans-serif" font-size="52" font-weight="700">A gate can fail, too.</text>
+<text x="72" y="207" fill="#aebdca" font-family="Arial,sans-serif" font-size="25">Allow / Deny is not a complete failure model</text>
+<g transform="translate(72 280)">
+<rect width="310" height="205" rx="18" fill="#1d3342" stroke="#55c6b0" stroke-width="2"/>
+<text x="28" y="58" fill="#55c6b0" font-family="Arial,sans-serif" font-size="28" font-weight="700">ALLOW</text>
+<text x="28" y="112" fill="#ffffff" font-family="Arial,sans-serif" font-size="24">A valid verdict</text>
+<text x="28" y="151" fill="#d3dde5" font-family="Arial,sans-serif" font-size="21">is returned.</text>
+</g>
+<g transform="translate(445 280)">
+<rect width="310" height="205" rx="18" fill="#1d3342" stroke="#e27d77" stroke-width="2"/>
+<text x="28" y="58" fill="#e27d77" font-family="Arial,sans-serif" font-size="28" font-weight="700">FAIL OPEN</text>
+<text x="28" y="112" fill="#ffffff" font-family="Arial,sans-serif" font-size="24">No verdict;</text>
+<text x="28" y="151" fill="#d3dde5" font-family="Arial,sans-serif" font-size="21">action proceeds.</text>
+</g>
+<g transform="translate(818 280)">
+<rect width="310" height="205" rx="18" fill="#1d3342" stroke="#e9b96e" stroke-width="2"/>
+<text x="28" y="58" fill="#e9b96e" font-family="Arial,sans-serif" font-size="28" font-weight="700">STALL</text>
+<text x="28" y="112" fill="#ffffff" font-family="Arial,sans-serif" font-size="24">The gate or</text>
+<text x="28" y="151" fill="#d3dde5" font-family="Arial,sans-serif" font-size="21">session stops.</text>
+</g>
+<text x="72" y="558" fill="#ffffff" font-family="Arial,sans-serif" font-size="29" font-weight="700">Security depends on enforcement AND liveness.</text>
+<text x="72" y="610" fill="#8fa2b2" font-family="Arial,sans-serif" font-size="18">Single-author preprint · six primary harnesses plus two held-out harnesses</text>
+</svg>
